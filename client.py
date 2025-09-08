@@ -10,4 +10,8 @@ while True:
     client.sendto(str(packet_number).encode('UTF-8'),('127.0.0.1','5005'))
     print ("The requested packet is")
     print (packet_number)
+
+    data,address=client.recvfrom(1024)
+    packet_data=data.decode('UTF-8')
     
+
