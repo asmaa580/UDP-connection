@@ -11,7 +11,7 @@ while True:
     send =random.choice([True,False])
 
     if send:
-        server.sendto(packet_data.encode(),address)
+        server.sendto(packet_data.encode('UTF-8'),address)
         print(packet_data)
         print("is send")
     else :
