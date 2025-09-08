@@ -18,7 +18,11 @@ while True:
         print("received")
         packet_number+=1
         time.sleep(1)
+    except client.timeout :
+        print ("Trying to send it again")
         
+
+
         
 
 
